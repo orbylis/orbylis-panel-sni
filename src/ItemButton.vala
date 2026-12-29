@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * Oculus Desktop: StatusNotifierItem tray indicator. Downstream only.
+ * Orbylis Desktop: StatusNotifierItem tray indicator. Downstream only.
  */
 
 /** The panel icon for one tray item: handles clicks, middle click and scroll. */

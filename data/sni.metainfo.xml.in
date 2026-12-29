@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="addon">
-  <id>com.oculusdesktop.wingpanel.sni</id>
-  <extends>com.oculusdesktop.wingpanel</extends>
+  <id>org.orbylis.wingpanel.sni</id>
+  <extends>org.orbylis.panel</extends>
   <name>Status Notifier Tray</name>
   <summary>Tray icons for apps using the StatusNotifierItem protocol</summary>
   <description>
@@ -9,8 +9,8 @@
   </description>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
-  <developer id="com.oculusdesktop"><name>Oculus Desktop Project</name></developer>
-  <url type="homepage">https://oculusdesktop.com/</url>
+  <developer id="org.orbylis"><name>Orbylis Desktop Project</name></developer>
+  <url type="homepage">https://orbylis.org/</url>
   <releases>
     <release version="0.1.0" date="2026-12-05"><description><p>Initial release.</p></description></release>
   </releases>

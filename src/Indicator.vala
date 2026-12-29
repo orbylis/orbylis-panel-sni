@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * Oculus Desktop downstream: StatusNotifierItem tray (oculus/initial). Not for elementary upstream.
+ * Orbylis Desktop downstream: StatusNotifierItem tray (orbylis/initial). Not for elementary upstream.
  * Removal condition: elementary ships its own StatusNotifierItem host in Wingpanel.
  */
 
